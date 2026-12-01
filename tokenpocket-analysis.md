@@ -69,7 +69,79 @@ Solana wallet, transfer interface, fee
 payment options, and Jupiter swap route.
 
 The findings provide a basis for further 
-research into Gas-Free transfers and user experience improvements
-This practical review explored TokenPocket's Solana wallet, transfer interface, fee payment options, and Jupiter swap route.
+research into Gas-Free transfers and user 
+experience improvements
+This practical review explored TokenPocket's
+Solana wallet, transfer interface, fee payment 
+options, and Jupiter swap route.
 
-The findings provide a basis for further research into Gas-Free transfers and user experience improvements.
+The findings provide a basis for further research
+into Gas-Free transfers and user experience improvements.
+
+Solana Transfer & Receive Testing
+
+1. USDT Receive Function
+
+The USDT receiving process on Solana was tested.
+
+Observations:
+
+- Solana is available as a network option.
+- The wallet displays a USDT token icon with a small SOL network indicator.
+- A receiving QR code is provided.
+- The receiving wallet address is displayed.
+- Users can copy the address.
+- Users can optionally enter a receiving amount.
+
+2. USDT Send Function
+
+The USDT sending interface was tested.
+
+Observations:
+
+- Users can select USDT on the Solana network.
+- The recipient address field is available.
+- Users can enter the transfer amount.
+- Users can select the asset to transfer.
+- Network fees are displayed when opening the Send screen.
+
+3. Network Fee Analysis
+
+Payment method: SOL
+
+Fee Type| Amount
+Total Fee| 0.00150944 SOL
+Base Fee| 0.000005 SOL
+Priority Fee| 0.000016 SOL
+
+Three transaction speed options are available:
+
+- Slow
+- Average
+- Fast
+
+During testing, switching between these options did not change the displayed fee or estimated confirmation time.
+
+4. Issues Identified
+
+1. The main asset list displays USDT without clearly identifying its network.
+2. The fee breakdown does not clearly explain the difference between the total fee and the displayed base and priority fees.
+3. Transaction speed options provide no visible difference in fee or estimated confirmation time.
+
+5. Recommendations
+
+1. Display network information more clearly in the main asset list.
+2. Provide a transparent breakdown of all transaction fee components.
+3. Make transaction speed options more informative and explain their impact.
+4. Improve the visibility of the selected blockchain network before users confirm a transfer.
+
+6. Testing Limitations
+
+No real transactions were performed. The testing covered the wallet interface and displayed information only.
+
+The transaction history remained empty because no transfers were made.
+
+Conclusion
+
+The Solana USDT transfer and receiving interfaces provide the essential functions for sending and receiving tokens. However, clearer network identification and more transparent fee information could improve the overall user experience.
+
