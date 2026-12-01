@@ -145,3 +145,22 @@ Conclusion
 
 The Solana USDT transfer and receiving interfaces provide the essential functions for sending and receiving tokens. However, clearer network identification and more transparent fee information could improve the overall user experience.
 
+ 7. Solana Network Fee Payment Methods
+
+During the interface testing, three network fee payment options were identified:
+
+- SOL
+- USDT
+- USDC
+
+**Observations:**
+- TokenPocket allows users to select different fee payment methods.
+- USDT and USDC are available as alternative payment options.
+- A sufficient token balance is required to use the selected payment method.
+- The wallet balance was 0 USDT during testing.
+
+**Testing Limitations:**
+
+No actual fee payment or transfer was performed.
+The availability and successful operation of token-based fee payment were not independently verified.
+
