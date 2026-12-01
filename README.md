@@ -65,5 +65,3 @@ This research demonstrates how public user
 feedback can be transformed into actionable
 product insights
 
-This research demonstrates how public user feedback can be transformed into actionable product insights.
-[01.12.2026 14:22] Alen Alen 1: Added initial TokenPocket user research report with key findings and UX recommendations.
