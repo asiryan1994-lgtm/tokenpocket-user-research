@@ -194,3 +194,12 @@ TokenPocket provides a subsidy-based approach to TRON USDT transfers and offers 
 
 Further testing with a funded wallet would be necessary to evaluate the complete transfer process and actual network fee experience.
 
+           
+           Additional Observations
+
+Subsidy Availability: The subsidy information displayed a 10-minute validity period and indicated that access may depend on queue availability.
+
+Energy Rental through Tronify: Selecting "Get More Energy" redirected to Tronify. The service displayed a minimum rental amount of 65 Energy units and a minimum rental duration of 10 minutes.
+
+Testing Limitation: Since no funded USDT balance was available, the actual USDT fee payment mechanism and final transaction cost could not be verified.
+
