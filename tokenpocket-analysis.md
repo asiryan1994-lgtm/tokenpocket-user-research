@@ -164,3 +164,33 @@ During the interface testing, three network fee payment options were identified:
 No actual fee payment or transfer was performed.
 The availability and successful operation of token-based fee payment were not independently verified.
 
+
+                    TRON USDT Transfer Experience
+
+Transfer Interface Testing
+
+The TRON USDT transfer interface was tested using the TokenPocket browser extension.
+
+Key observations:
+
+1. Network Fee: The interface displays "Subsidy" as the network fee option.
+2. Subsidy Information: The subsidy feature provides up to 10 free subsidies per month. Each subsidy is valid for 10 minutes and may involve a waiting queue.
+3. Energy Option: The interface provides an option to obtain additional energy through Tronify.
+4. Recipient Address: The transfer form includes a recipient address field with a "Select Wallet" option.
+5. Transfer Amount: No minimum transfer amount restriction was displayed during the interface inspection.
+6. MAX Button: The MAX button is available. When the USDT balance is zero, pressing it does not automatically fill in an amount.
+7. Validation: The interface displays a red "Enter amount" message when the amount field is empty.
+8. Next Button: The Next button appears light blue when no transfer amount is entered.
+
+Testing Limitations
+
+No actual USDT transfer was performed because the wallet had a zero USDT balance.
+
+The testing focused on the interface, fee information, subsidy mechanism, and transfer form validation.
+
+Conclusion
+
+TokenPocket provides a subsidy-based approach to TRON USDT transfers and offers an additional energy acquisition option.
+
+Further testing with a funded wallet would be necessary to evaluate the complete transfer process and actual network fee experience.
+
