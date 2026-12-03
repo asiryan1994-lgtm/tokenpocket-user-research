@@ -128,7 +128,7 @@ Based on the observations, the following improvements are recommended:
 No real USDT transfers or swaps were completed during testing.
 
 The testing covered the wallet interface, displayed fee information, receiving and sending forms, and swap quotes.
-[02.12.2026 16:42] Alen Alen 1: The wallet had insufficient funds to complete transactions using the alternative fee payment methods.
+ The wallet had insufficient funds to complete transactions using the alternative fee payment methods.
 
 The transaction history remained empty because no transfers were submitted.
 
@@ -181,7 +181,73 @@ Subsidy Availability: The subsidy information displayed a 10-minute validity per
 
 Energy Rental through Tronify: Selecting "Get More Energy" redirected to Tronify. The service displayed a minimum rental amount of 65 Energy units and a minimum rental duration of 10 minutes.
 
-Testing Limitation: Since no funded USDT balance was available, the actual USDT fee payment mechanism and final transaction cost could not be verified.
+Testing Limitation: Since no funded USDT balance was available, the actual USDT fee payment mechanism and final transaction cost could 
+not be verified.
+
+TRON USDD Network Fee Payment — Official Feature Guide
+
+According to TokenPocket's official documentation, users can select USDD as an alternative payment method for TRON network fees.
+
+How it works:
+
+Open TokenPocket and select USDD.
+
+Tap Transfer.
+
+Enter the recipient address and transfer amount.
+
+Open the Pay With option.
+
+Select USDD instead of the default TRX payment method.
+
+Review the detailed fee information, including bandwidth and energy rental parameters.
+
+Check that USDD is displayed as the network fee currency in the transaction details.
+
+The user can then confirm the payment to execute the on-chain transaction.
+
+Important Conditions:
+
+The feature is supported on the latest iOS and Android versions 2.8.0 or above.
+
+TokenPocket documentation mentions a limited-time subsidy.
+
+Actual fees and available conditions should be checked in the wallet before confirmation.
+
+Testing Limitation:
+
+This feature was reviewed using TokenPocket's official documentation. A real USDD-funded transaction was not performed during this 
+research.
+
+TRON USDT Network Fee Payment — Official Feature Guide
+
+According to TokenPocket's official documentation, users can pay TRON network fees directly with USDT without holding TRX.
+
+How to Use the Feature:
+
+1. Open TokenPocket and select the TRON wallet.
+2. Select USDT and tap Transfer.
+3. Enter the recipient's TRON (TRC20) address and transfer amount.
+4. Check the available network fee payment options.
+5. Claim an available daily subsidy or apply a valid network fee redemption code, if eligible.
+6. Review the estimated network fee and payment asset.
+7. Confirm the transaction if all details are correct.
+
+Additional Fee Management Options:
+
+- Energy Rental can help reduce transfer costs.
+- Daily subsidies are available on a first-come, first-served basis.
+- Network fee redemption codes may provide discounts or cover the full fee.
+
+Important Conditions:
+
+The actual network fee is not fixed. It depends on Energy and Bandwidth requirements, available network resources, recipient account status, and applicable subsidies.
+
+Users should always check the final fee displayed in TokenPocket before confirming a transaction.
+
+Testing Limitation:
+
+The USDT fee payment feature was reviewed using official TokenPocket documentation and practical interface observations. A real USDT-funded fee payment was not completed during this research because the test wallet had no funded USDT balance.
 
                      Solana vs TRON — Practical Comparison
 
