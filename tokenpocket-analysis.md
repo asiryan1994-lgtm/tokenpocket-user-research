@@ -1,4 +1,4 @@
-              # TokenPocket Practical Analysis — Solana and TRON
+2 # TokenPocket Practical Analysis — Solana and TRON
 
 
 ## 1. Overview
@@ -255,7 +255,7 @@ The USDT fee payment feature was reviewed using official TokenPocket documentati
 
 During the research, both Solana and TRON networks were explored through the TokenPocket wallet.
 
-## Solana
+### Solana
 
 - The wallet displayed network fees directly on the send screen.
 - Transfer costs included base fees, priority fees, and token account creation fees.
