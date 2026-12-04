@@ -65,3 +65,8 @@ This research demonstrates how public user
 feedback can be transformed into actionable
 product insights.
 
+## Research Files
+
+- [Practical Analysis — Solana and TRON](tokenpocket-analysis.md)
+- [User Review Analysis](review-analysis.md)
+
