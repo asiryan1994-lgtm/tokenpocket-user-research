@@ -146,8 +146,7 @@ However, clearer network identification, more transparent fee information, and b
 
 The findings provide a basis for further research into Gas-Free transfers and user experience improvements.
 
-
- ##  TRON USDT Transfer Experience
+## TRON USDT Transfer Experience
 
 ### Transfer Interface Testing
 
@@ -177,7 +176,7 @@ TokenPocket provides a subsidy-based approach to TRON USDT transfers and offers 
 Further testing with a funded wallet would be necessary to evaluate the complete transfer process and actual network fee experience.
 
            
- ## Additional Observations
+## Additional Observations
 
 Subsidy Availability: The subsidy information displayed a 10-minute validity period and indicated that access may depend on queue availability.
 
@@ -249,7 +248,7 @@ Users should always check the final fee displayed in TokenPocket before confirmi
 
 ### Testing Limitation:
 
-The USDT fee payment feature was reviewed using official TokenPocket documentation and practical interface observations. A real USDT-funded fee payment was not completed during this research because the test wallet had no funded USDT balance
+The USDT fee payment feature was reviewed using official TokenPocket documentation and practical interface observations. A real USDT-funded fee payment was not completed during this research because the test wallet had no funded USDT balance.
 
 ## Solana vs TRON — Practical Comparison
 
@@ -259,7 +258,7 @@ During the research, both Solana and TRON networks were explored through the Tok
 
 - The wallet displayed network fees directly on the send screen.
 - Transfer costs included base fees, priority fees, and token account creation fees.
-  SOL was shown as the default fee asset, while USDT and USDC were also displayed as alternative payment options. Their successful use    could not be verified because the test wallet had insufficient funds.      
+- SOL was shown as the default fee asset, while USDT and USDC were also displayed as alternative payment options. Their successful use could not be verified because the test wallet had insufficient funds    
 - Jupiter was available as a swap route.
 
 ### TRON
