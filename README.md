@@ -1,4 +1,4 @@
-#TokenPocket Wallet — User Research
+# TokenPocket Wallet — User Research
 
 1. Project Overview
 
@@ -63,5 +63,5 @@ remain important areas for improvement.
 
 This research demonstrates how public user 
 feedback can be transformed into actionable
-product insights
+product insights.
 
