@@ -1,11 +1,11 @@
-                TokenPocket Practical Analysis — Solana
+                TokenPocket Practical Analysis — Solana and TRON
 
 
 1. Overview
 
 Wallet: TokenPocket
 Version: 2.21.0
-Network tested: Solana
+Networks tested: Solana and TRON
 
 The goal of this research was to explore TokenPocket's wallet interface, token transfers, network fee payment options, and swap functionality.
 
@@ -17,7 +17,7 @@ The following features were explored:
 - Receive tokens
 - Send tokens
 - Swap tokens
-- Solana network selection
+- Solana and TRON network selection
 
 3. USDT Receive Function
 
