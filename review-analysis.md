@@ -11,19 +11,20 @@ This project analyzes 12 user reviews of the TokenPocket crypto wallet collected
 
 2. Review Classification
 
-Review| Category| Sentiment| Priority
-1| Feature Requests| Neutral| Low
-2| General Feedback| Positive| Low
-3| Swap Feature Request| Neutral| Low
-4| Browser Security Concern| Negative| High
-5| General Satisfaction| Positive| Low
-6| External Phishing Scam| Excluded| —
-7| UI/UX| Negative| High
-8| Login and Loading Issues| Negative| High
-9| General Feedback / Airdrop| Positive| Low
-10| DeFi Connectivity| Positive| Low
-11| General Satisfaction| Positive| Low
-12| UI/UX| Negative| High
+| Review | Category | Sentiment | Priority |
+|---|---|---|---|
+| 1 | Feature Requests | Neutral | Low |
+| 2 | General Feedback | Positive | Low |
+| 3 | Swap Feature Request | Neutral | Low |
+| 4 | Browser Security Concern | Negative | High |
+| 5 | General Satisfaction | Positive | Low |
+| 6 | External Phishing Scam | Excluded | — |
+| 7 | UI/UX | Negative | High |
+| 8 | Login and Loading Issues | Negative | High |
+| 9 | General Feedback / Airdrop | Positive | Low |
+| 10 | DeFi Connectivity | Positive | Low |
+| 11 | General Satisfaction | Positive | Low |
+| 12 | UI/UX | Negative | High |
 
 3. Key Findings
 
@@ -63,4 +64,4 @@ reliability as important areas for improvement.
 
 TokenPocket could improve user satisfaction by addressing login problems, simplifying navigation and expanding useful wallet functionality.
 
-This project demonstrates practical skills in user feedback analysis, sentiment classification, issue prioritization and product improvement recommendations
+This project demonstrates practical skills in user feedback analysis, sentiment classification, issue prioritization and product improvement recommendations.
