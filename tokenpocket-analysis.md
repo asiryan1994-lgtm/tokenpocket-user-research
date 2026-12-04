@@ -1,4 +1,4 @@
-2 # TokenPocket Practical Analysis — Solana and TRON
+# TokenPocket Practical Analysis — Solana and TRON
 
 
 ## 1. Overview
@@ -249,7 +249,7 @@ Users should always check the final fee displayed in TokenPocket before confirmi
 
 ### Testing Limitation:
 
-The USDT fee payment feature was reviewed using official TokenPocket documentation and practical interface observations. A real USDT-funded fee payment was not completed during this research because the test wallet had no funded USDT bal
+The USDT fee payment feature was reviewed using official TokenPocket documentation and practical interface observations. A real USDT-funded fee payment was not completed during this research because the test wallet had no funded USDT balance
 
 ## Solana vs TRON — Practical Comparison
 
