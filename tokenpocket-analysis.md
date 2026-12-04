@@ -258,7 +258,7 @@ During the research, both Solana and TRON networks were explored through the Tok
 
 - The wallet displayed network fees directly on the send screen.
 - Transfer costs included base fees, priority fees, and token account creation fees.
-- SOL was shown as the default fee asset, while USDT and USDC were also displayed as alternative payment options. Their successful use could not be verified because the test wallet had insufficient funds    
+- SOL was shown as the default fee asset, while USDT and USDC were also displayed as alternative payment options. Their successful use could not be verified because the test wallet had insufficient funds.   
 - Jupiter was available as a swap route.
 
 ### TRON
