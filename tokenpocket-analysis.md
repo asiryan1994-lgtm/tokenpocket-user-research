@@ -99,11 +99,11 @@ These figures represent the displayed quote during testing and may change with m
 
 ## 7. Gas-Free Observation
 
-During the tested transfer and swap flows, no Gas-Free label was observed.
+During testing of the TokenPocket Chrome extension, no Gas-Free label was observed in the tested transfer and swap flows.
 
-The wallet displayed alternative network fee payment options, but this alone does not confirm that the Gas-Free feature was activated.
+However, TokenPocket's official documentation describes Gas-Free transfer support for Solana and TRON on supported wallet versions.
 
-Further testing with an eligible transaction and sufficient token balance is required.
+The feature could not be independently verified during this Chrome extension test. Further testing on a supported mobile wallet version with an eligible transaction is required.
 
 ## 8. User Experience Issues Identified
 
